@@ -43,8 +43,8 @@ Breakdown by repo: neelequip 25, Neel 9, Connect-4-game 5, projrc 4, BookNest 2 
 | reticlehq/reticle#1730 | #1677 engine: stale-response check matches page_size and other enumerating spellings | **MERGED 2026-10-18**; approved by divshekhar, who suggested a value-check follow-up |
 | reticlehq/reticle#1737 | #1730 review follow-up: stale-response check compares paging values, not only names | **MERGED 2026-10-19**, approved by divshekhar |
 | lingui/js-lingui#2773 | #1704 warn when `cjs` catalogs land in a `"type": "module"` package | **CLOSED 2026-12-09** by andrii-bodnar, unmerged: a new check on every `lingui compile` run with no way to turn it off needs more thought; #1704 stays open |
-| reticlehq/reticle#2240 | #1707 init wires the web build of an Expo app | open; third review (2026-11-23): guard fixes (expoPortIn into cli-port.ts) and rebase done 2026-12-12; Linux verify + gate:install run pending |
-| reticlehq/reticle#2450 | #2291 text predicate `count` | open; maintainer called it ready apart from a rebase (2026-11-25); rebased and force-pushed 2026-12-12, text-count pieces moved to text-predicate.ts for the line caps |
+| reticlehq/reticle#2240 | #1707 init wires the web build of an Expo app | open; third review (2026-11-23): guard fixes (expoPortIn into cli-port.ts) and rebase done 2026-12-12; pnpm verify and gate:install (13/13) pass on Linux; CI green |
+| reticlehq/reticle#2450 | #2291 text predicate `count` | open; maintainer called it ready apart from a rebase (2026-11-25); rebased and force-pushed 2026-12-12, text-count pieces moved to text-predicate.ts for the line caps; CI green |
 | (proposal) | lingui #1704 compileNamespace vs "type": "module" | asked maintainers which fix they want, 2026-10-05; no code until they answer |
 
 Lesson: search all-state PRs for the issue number before claiming.
